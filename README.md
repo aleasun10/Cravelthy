@@ -23,3 +23,9 @@ También se puede compilar con `gradlew.bat assembleDebug` en Windows, una vez c
 Prototipo académico. La autenticación local guarda contraseñas sin cifrar en SharedPreferences; no utilizar credenciales reales. Antes de una publicación para usuarios finales debe sustituirse por un mecanismo de autenticación seguro. Los avisos de alergias son orientativos, no garantizan la ausencia de alérgenos ni sustituyen la comprobación de ingredientes.
 
 Autor: Alejandro Muñoz Paredes.
+
+## Derechos de autor
+
+Copyright © 2026 Alejandro Muñoz Paredes. Todos los derechos reservados sobre el código original de Cravelthy.
+
+El repositorio se publica con fines académicos y de portfolio profesional. No se concede una licencia de código abierto ni autorización adicional para reproducir, modificar, redistribuir o explotar el código original sin permiso previo del titular, sin perjuicio de los derechos reconocidos por la legislación aplicable y las condiciones de GitHub. Las dependencias y los recursos de terceros conservan sus respectivas licencias y derechos.

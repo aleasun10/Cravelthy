@@ -1,0 +1,22 @@
+# Gradle y compilación
+.gradle/
+**/build/
+
+# Android Studio y configuración local
+.idea/
+*.iml
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Firmas y credenciales
+*.jks
+*.keystore
+keystore.properties
+.env
+.env.*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

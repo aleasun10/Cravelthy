@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="verde_principal">#A8D5BA</color>
+    <color name="verde_texto">#2F4F4F</color>
+    <color name="crema_fondo">#FFF8F0</color>
+    <color name="blanco_tarjeta">#FAFAF7</color>
+    <color name="melocoton_aviso">#F4B183</color>
+    <color name="gris_borde">#E8E5DD</color>
+    <color name="gris_suave">#6A6A6A</color>
+    <color name="gris_imagen">#EDEAE3</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="negro">#000000</color>
+    <color name="verde_oscuro_logo">#2F4F4F</color>
+</resources>

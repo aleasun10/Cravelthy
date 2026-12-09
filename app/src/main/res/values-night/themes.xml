@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.Cravelthy" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/verde_principal</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorSecondary">@color/verde_principal</item>
+        <item name="colorOnSecondary">@color/blanco</item>
+        <item name="android:statusBarColor">@color/crema_fondo</item>
+        <item name="android:navigationBarColor">@color/crema_fondo</item>
+    </style>
+
+    <style name="Theme.Cravelthy" parent="Base.Theme.Cravelthy" />
+
+    <style name="BottomNavText" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:fontFamily">@font/nunito_sans</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+</resources>

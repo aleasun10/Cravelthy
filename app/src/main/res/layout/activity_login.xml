@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema_fondo"
+    tools:context=".activities.LoginActivity">
+
+    <ImageView
+        android:id="@+id/tvTituloLogin"
+        android:layout_width="480dp"
+        android:layout_height="230dp"
+        android:layout_marginTop="-15dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="Logo de Cravelthy"
+        android:scaleType="fitCenter"
+        android:src="@drawable/cravelthy_logo_login"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubtituloLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-55dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Inicia sesión para continuar"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloLogin" />
+
+    <EditText
+        android:id="@+id/etCorreoLogin"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="50dp"
+        android:layout_marginEnd="34dp"
+        android:backgroundTint="@color/verde_principal"
+        android:fontFamily="sans-serif-medium"
+        android:hint="Correo electrónico"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textColorHint="@color/gris_suave"
+        android:textSize="19sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtituloLogin" />
+
+    <EditText
+        android:id="@+id/etPasswordLogin"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="18dp"
+        android:backgroundTint="@color/verde_principal"
+        android:fontFamily="sans-serif-medium"
+        android:hint="Contraseña"
+        android:inputType="textPassword"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textColorHint="@color/gris_suave"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toEndOf="@id/etCorreoLogin"
+        app:layout_constraintStart_toStartOf="@id/etCorreoLogin"
+        app:layout_constraintTop_toBottomOf="@id/etCorreoLogin" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnIniciarSesion"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="36dp"
+        android:background="@drawable/bg_boton_principal"
+        android:fontFamily="sans-serif-black"
+        android:text="Iniciar sesión"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toEndOf="@id/etPasswordLogin"
+        app:layout_constraintStart_toStartOf="@id/etPasswordLogin"
+        app:layout_constraintTop_toBottomOf="@id/etPasswordLogin" />
+
+    <TextView
+        android:id="@+id/tvIrARegistro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="26dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="¿No tienes cuenta? Regístrate"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnIniciarSesion" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

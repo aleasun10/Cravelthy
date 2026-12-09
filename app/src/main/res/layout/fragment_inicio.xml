@@ -1,0 +1,587 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema_fondo"
+    android:fillViewport="true"
+    android:clipToPadding="false">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="20dp"
+        android:paddingTop="34dp"
+        android:paddingEnd="20dp"
+        android:paddingBottom="12dp"
+        android:clipChildren="false"
+        android:clipToPadding="false">
+
+        <TextView
+            android:id="@+id/tvSaludoInicio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Hola, Cravelthyer"
+            android:textColor="@color/verde_oscuro_logo"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:id="@+id/tvSubtituloInicio"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="¿Qué antojo tienes hoy?"
+            android:textColor="@color/verde_oscuro_logo"
+            android:textSize="16sp"
+            android:textStyle="normal"
+            android:fontFamily="sans-serif-medium" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <EditText
+                android:id="@+id/etBuscarInicio"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:backgroundTint="@color/verde_principal"
+                android:hint="Buscar recetas..."
+                android:paddingBottom="8dp"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textColorHint="@color/gris_suave"
+                android:textSize="16sp"
+                android:textStyle="normal"
+                android:fontFamily="sans-serif-medium" />
+
+            <ImageButton
+                android:id="@+id/btnFiltrosInicio"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:layout_marginStart="12dp"
+                android:background="@drawable/bg_filtro_circular"
+                android:backgroundTint="@null"
+                android:contentDescription="Filtros"
+                android:padding="12dp"
+                android:scaleType="centerInside"
+                android:src="@drawable/ic_filter_lines"
+                app:tint="@color/blanco" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="30dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Recetas recomendadas"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+
+            <TextView
+                android:id="@+id/tvVerTodasRecomendadas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ver todas"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:scrollbars="none"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:paddingBottom="10dp">
+
+            <LinearLayout
+                android:id="@+id/layoutRecomendadas"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardRecomendada1"
+                    android:layout_width="260dp"
+                    android:layout_height="120dp"
+                    android:layout_marginEnd="16dp"
+                    app:cardBackgroundColor="@color/blanco_tarjeta"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="6dp"
+                    app:cardUseCompatPadding="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:layout_width="95dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/gris_imagen">
+
+                            <ImageView
+                                android:id="@+id/imgRecomendada1"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:src="@android:drawable/ic_menu_gallery" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:paddingStart="12dp"
+                            android:paddingTop="12dp"
+                            android:paddingEnd="12dp"
+                            android:paddingBottom="12dp">
+
+                            <TextView
+                                android:id="@+id/tvTarjetaRecomendada1"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="2"
+                                android:text="Receta recomendada 1"
+                                android:textColor="@color/verde_oscuro_logo"
+                                android:textSize="16sp"
+                                android:textStyle="normal"
+                                android:fontFamily="sans-serif-medium" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:id="@+id/tvMetaRecomendada1"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Fácil · 8 min"
+                                    android:textColor="@color/verde_oscuro_logo"
+                                    android:textSize="14sp"
+                                    android:textStyle="normal"
+                                    android:fontFamily="sans-serif-medium" />
+
+                                <ImageView
+                                    android:id="@+id/ivAlergiaRecomendada1"
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:src="@drawable/ic_alergia"
+                                    android:tint="@color/melocoton_aviso"
+                                    android:contentDescription="Aviso de alergia"
+                                    android:visibility="gone" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardRecomendada2"
+                    android:layout_width="260dp"
+                    android:layout_height="120dp"
+                    app:cardBackgroundColor="@color/blanco_tarjeta"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="6dp"
+                    app:cardUseCompatPadding="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:layout_width="95dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/gris_imagen">
+
+                            <ImageView
+                                android:id="@+id/imgRecomendada2"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:src="@android:drawable/ic_menu_gallery" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:paddingStart="12dp"
+                            android:paddingTop="12dp"
+                            android:paddingEnd="12dp"
+                            android:paddingBottom="12dp">
+
+                            <TextView
+                                android:id="@+id/tvTarjetaRecomendada2"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="2"
+                                android:text="Receta recomendada 2"
+                                android:textColor="@color/verde_oscuro_logo"
+                                android:textSize="16sp"
+                                android:textStyle="normal"
+                                android:fontFamily="sans-serif-medium" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:id="@+id/tvMetaRecomendada2"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Media · 20 min"
+                                    android:textColor="@color/verde_oscuro_logo"
+                                    android:textSize="14sp"
+                                    android:textStyle="normal"
+                                    android:fontFamily="sans-serif-medium" />
+
+                                <ImageView
+                                    android:id="@+id/ivAlergiaRecomendada2"
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:src="@drawable/ic_alergia"
+                                    android:tint="@color/melocoton_aviso"
+                                    android:contentDescription="Aviso de alergia"
+                                    android:visibility="gone" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:text="Categorías populares"
+            android:textColor="@color/verde_oscuro_logo"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:orientation="horizontal"
+            android:clipToPadding="false"
+            android:clipChildren="false">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnDesayunos"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_chip_seleccionado"
+                android:backgroundTint="@null"
+                android:elevation="2dp"
+                android:text="Desayunos"
+                android:textAllCaps="false"
+                android:textColor="@color/blanco"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnAlmuerzos"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_chip_normal"
+                android:backgroundTint="@null"
+                android:elevation="2dp"
+                android:text="Almuerzos"
+                android:textAllCaps="false"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal"
+            android:clipToPadding="false"
+            android:clipChildren="false">
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnCenas"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="8dp"
+                android:background="@drawable/bg_chip_normal"
+                android:backgroundTint="@null"
+                android:elevation="2dp"
+                android:text="Cenas"
+                android:textAllCaps="false"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+
+            <androidx.appcompat.widget.AppCompatButton
+                android:id="@+id/btnSnacks"
+                android:layout_width="0dp"
+                android:layout_height="46dp"
+                android:layout_weight="1"
+                android:layout_marginStart="8dp"
+                android:background="@drawable/bg_chip_normal"
+                android:backgroundTint="@null"
+                android:elevation="2dp"
+                android:text="Snacks"
+                android:textAllCaps="false"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            android:orientation="horizontal"
+            android:gravity="center_vertical">
+
+            <TextView
+                android:id="@+id/tvCategoriaActiva"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Desayunos"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+
+            <TextView
+                android:id="@+id/tvVerMasCategoria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Ver más"
+                android:textColor="@color/verde_oscuro_logo"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:fontFamily="sans-serif" />
+        </LinearLayout>
+
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:scrollbars="none"
+            android:clipToPadding="false"
+            android:clipChildren="false"
+            android:paddingBottom="10dp">
+
+            <LinearLayout
+                android:id="@+id/layoutCategoria"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:clipChildren="false"
+                android:clipToPadding="false">
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardCategoria1"
+                    android:layout_width="260dp"
+                    android:layout_height="120dp"
+                    android:layout_marginEnd="16dp"
+                    app:cardBackgroundColor="@color/blanco_tarjeta"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="6dp"
+                    app:cardUseCompatPadding="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:layout_width="95dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/gris_imagen">
+
+                            <ImageView
+                                android:id="@+id/imgCategoria1"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:src="@android:drawable/ic_menu_gallery" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:paddingStart="12dp"
+                            android:paddingTop="12dp"
+                            android:paddingEnd="12dp"
+                            android:paddingBottom="12dp">
+
+                            <TextView
+                                android:id="@+id/tvTarjetaCategoria1"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="2"
+                                android:text="Receta categoría 1"
+                                android:textColor="@color/verde_oscuro_logo"
+                                android:textSize="16sp"
+                                android:textStyle="normal"
+                                android:fontFamily="sans-serif-medium" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:id="@+id/tvMetaCategoria1"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Fácil · 8 min"
+                                    android:textColor="@color/verde_oscuro_logo"
+                                    android:textSize="14sp"
+                                    android:textStyle="normal"
+                                    android:fontFamily="sans-serif-medium" />
+
+                                <ImageView
+                                    android:id="@+id/ivAlergiaCategoria1"
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:src="@drawable/ic_alergia"
+                                    android:tint="@color/melocoton_aviso"
+                                    android:contentDescription="Aviso de alergia"
+                                    android:visibility="gone" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:id="@+id/cardCategoria2"
+                    android:layout_width="260dp"
+                    android:layout_height="120dp"
+                    app:cardBackgroundColor="@color/blanco_tarjeta"
+                    app:cardCornerRadius="18dp"
+                    app:cardElevation="6dp"
+                    app:cardUseCompatPadding="true">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="horizontal">
+
+                        <FrameLayout
+                            android:layout_width="95dp"
+                            android:layout_height="match_parent"
+                            android:background="@color/gris_imagen">
+
+                            <ImageView
+                                android:id="@+id/imgCategoria2"
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:scaleType="centerCrop"
+                                android:src="@android:drawable/ic_menu_gallery" />
+                        </FrameLayout>
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="match_parent"
+                            android:layout_weight="1"
+                            android:orientation="vertical"
+                            android:paddingStart="12dp"
+                            android:paddingTop="12dp"
+                            android:paddingEnd="12dp"
+                            android:paddingBottom="12dp">
+
+                            <TextView
+                                android:id="@+id/tvTarjetaCategoria2"
+                                android:layout_width="match_parent"
+                                android:layout_height="0dp"
+                                android:layout_weight="1"
+                                android:ellipsize="end"
+                                android:maxLines="2"
+                                android:text="Receta categoría 2"
+                                android:textColor="@color/verde_oscuro_logo"
+                                android:textSize="16sp"
+                                android:textStyle="normal"
+                                android:fontFamily="sans-serif-medium" />
+
+                            <LinearLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:orientation="horizontal"
+                                android:gravity="center_vertical">
+
+                                <TextView
+                                    android:id="@+id/tvMetaCategoria2"
+                                    android:layout_width="0dp"
+                                    android:layout_height="wrap_content"
+                                    android:layout_weight="1"
+                                    android:text="Fácil · 8 min"
+                                    android:textColor="@color/verde_oscuro_logo"
+                                    android:textSize="14sp"
+                                    android:textStyle="normal"
+                                    android:fontFamily="sans-serif-medium" />
+
+                                <ImageView
+                                    android:id="@+id/ivAlergiaCategoria2"
+                                    android:layout_width="18dp"
+                                    android:layout_height="18dp"
+                                    android:src="@drawable/ic_alergia"
+                                    android:tint="@color/melocoton_aviso"
+                                    android:contentDescription="Aviso de alergia"
+                                    android:visibility="gone" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+        </HorizontalScrollView>
+
+    </LinearLayout>
+</ScrollView>

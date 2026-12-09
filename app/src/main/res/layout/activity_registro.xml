@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema_fondo"
+    tools:context=".activities.RegistroActivity">
+
+    <ImageView
+        android:id="@+id/tvTituloRegistro"
+        android:layout_width="480dp"
+        android:layout_height="220dp"
+        android:layout_marginTop="-20dp"
+        android:adjustViewBounds="true"
+        android:contentDescription="Logo de Cravelthy"
+        android:scaleType="fitCenter"
+        android:src="@drawable/cravelthy_logo_login"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/tvSubtituloRegistro"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="-65dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="Crea tu cuenta"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textSize="18sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvTituloRegistro" />
+
+    <EditText
+        android:id="@+id/etNombreRegistro"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginStart="34dp"
+        android:layout_marginTop="38dp"
+        android:layout_marginEnd="34dp"
+        android:backgroundTint="@color/verde_principal"
+        android:fontFamily="sans-serif-medium"
+        android:hint="Nombre de usuario"
+        android:inputType="textPersonName"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textColorHint="@color/gris_suave"
+        android:textSize="19sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvSubtituloRegistro" />
+
+    <EditText
+        android:id="@+id/etCorreoRegistro"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/verde_principal"
+        android:fontFamily="sans-serif-medium"
+        android:hint="Correo electrónico"
+        android:inputType="textEmailAddress"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textColorHint="@color/gris_suave"
+        android:textSize="19sp"
+        app:layout_constraintEnd_toEndOf="@id/etNombreRegistro"
+        app:layout_constraintStart_toStartOf="@id/etNombreRegistro"
+        app:layout_constraintTop_toBottomOf="@id/etNombreRegistro" />
+
+    <EditText
+        android:id="@+id/etPasswordRegistro"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/verde_principal"
+        android:fontFamily="sans-serif-medium"
+        android:hint="Contraseña"
+        android:inputType="textPassword"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textColorHint="@color/gris_suave"
+        android:textSize="19sp"
+        app:layout_constraintEnd_toEndOf="@id/etCorreoRegistro"
+        app:layout_constraintStart_toStartOf="@id/etCorreoRegistro"
+        app:layout_constraintTop_toBottomOf="@id/etCorreoRegistro" />
+
+    <EditText
+        android:id="@+id/etConfirmarPasswordRegistro"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="16dp"
+        android:backgroundTint="@color/verde_principal"
+        android:fontFamily="sans-serif-medium"
+        android:hint="Confirmar contraseña"
+        android:inputType="textPassword"
+        android:paddingHorizontal="16dp"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textColorHint="@color/gris_suave"
+        android:textSize="19sp"
+        app:layout_constraintEnd_toEndOf="@id/etPasswordRegistro"
+        app:layout_constraintStart_toStartOf="@id/etPasswordRegistro"
+        app:layout_constraintTop_toBottomOf="@id/etPasswordRegistro" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/btnRegistrarse"
+        android:layout_width="0dp"
+        android:layout_height="56dp"
+        android:layout_marginTop="30dp"
+        android:background="@drawable/bg_boton_principal"
+        android:fontFamily="sans-serif-black"
+        android:text="Registrarse"
+        android:textAllCaps="false"
+        android:textColor="@color/blanco"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toEndOf="@id/etConfirmarPasswordRegistro"
+        app:layout_constraintStart_toStartOf="@id/etConfirmarPasswordRegistro"
+        app:layout_constraintTop_toBottomOf="@id/etConfirmarPasswordRegistro" />
+
+    <TextView
+        android:id="@+id/tvVolverLogin"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="sans-serif-medium"
+        android:text="¿Ya tienes cuenta? Inicia sesión"
+        android:textColor="@color/verde_oscuro_logo"
+        android:textSize="17sp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/btnRegistrarse" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

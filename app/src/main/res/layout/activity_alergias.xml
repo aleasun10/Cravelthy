@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/crema_fondo">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:paddingStart="24dp"
+        android:paddingTop="36dp"
+        android:paddingEnd="24dp"
+        android:paddingBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Configura tus alergias"
+            android:textColor="@color/verde_oscuro_logo"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:text="Selecciona las alergias que quieras tener en cuenta en la app"
+            android:textColor="@color/verde_oscuro_logo"
+            android:textSize="18sp"
+            android:textStyle="normal"
+            android:fontFamily="sans-serif-medium"
+            android:alpha="0.9" />
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="24dp"
+            app:cardBackgroundColor="@color/blanco_tarjeta"
+            app:cardCornerRadius="20dp"
+            app:cardElevation="6dp"
+            app:cardUseCompatPadding="true">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <CheckBox
+                    android:id="@+id/cbGluten"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Gluten"
+                    android:textColor="@color/verde_oscuro_logo"
+                    android:textSize="20sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium"
+                    android:buttonTint="@color/verde_oscuro_logo" />
+
+                <CheckBox
+                    android:id="@+id/cbLactosa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Lactosa"
+                    android:textColor="@color/verde_oscuro_logo"
+                    android:textSize="20sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium"
+                    android:buttonTint="@color/verde_oscuro_logo" />
+
+                <CheckBox
+                    android:id="@+id/cbHuevo"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Huevo"
+                    android:textColor="@color/verde_oscuro_logo"
+                    android:textSize="20sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium"
+                    android:buttonTint="@color/verde_oscuro_logo" />
+
+                <CheckBox
+                    android:id="@+id/cbFrutosSecos"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Frutos secos"
+                    android:textColor="@color/verde_oscuro_logo"
+                    android:textSize="20sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium"
+                    android:buttonTint="@color/verde_oscuro_logo" />
+
+                <CheckBox
+                    android:id="@+id/cbMarisco"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Marisco"
+                    android:textColor="@color/verde_oscuro_logo"
+                    android:textSize="20sp"
+                    android:textStyle="normal"
+                    android:fontFamily="sans-serif-medium"
+                    android:buttonTint="@color/verde_oscuro_logo" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/btnGuardarAlergias"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="28dp"
+            android:background="@drawable/bg_boton_principal"
+            android:backgroundTint="@null"
+            android:text="Guardar alergias"
+            android:textAllCaps="false"
+            android:textColor="@color/blanco"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:fontFamily="sans-serif-medium" />
+
+    </LinearLayout>
+</ScrollView>

@@ -2,8 +2,6 @@
 
 Aplicación Android de recetas saludables desarrollada en Java y XML como proyecto académico de Desarrollo de Aplicaciones Multiplataforma.
 
-El código fuente está pendiente de incorporarse a este repositorio.
-
 ## Funcionalidades
 - Registro e inicio de sesión local.
 - Catálogo de 24 recetas: desayunos, almuerzos, cenas y snacks.
@@ -11,10 +9,17 @@ El código fuente está pendiente de incorporarse a este repositorio.
 - Detalle con ingredientes, preparación, dificultad y tiempo estimado.
 - Favoritos, perfil y preferencias de alergias.
 
-## Tecnologías
-Java, Android SDK 36, Gradle, AndroidX y Material Components.
+## Tecnologías y arquitectura
+Java 11 (compatibilidad del código), Android SDK 36, Gradle 8.13, AndroidX y Material Components. La aplicación organiza el código en activities, fragments, models, data y utils. Los datos se gestionan localmente.
 
-## Estado
-Prototipo académico. La autenticación local guarda contraseñas sin cifrar; no utilizar credenciales reales. Los avisos de alergias son orientativos.
+## Ejecución
+1. Abrir la carpeta raíz en Android Studio con un JDK compatible con AGP 8.13.2 (JDK 17 o superior compatible) y Android SDK 36.
+2. Sincronizar Gradle.
+3. Ejecutar en un emulador o dispositivo Android (API 24 o superior).
+
+También se puede compilar con `gradlew.bat assembleDebug` en Windows, una vez configurado el SDK.
+
+## Estado y limitaciones
+Prototipo académico. La autenticación local guarda contraseñas sin cifrar en SharedPreferences; no utilizar credenciales reales. Antes de una publicación para usuarios finales debe sustituirse por un mecanismo de autenticación seguro. Los avisos de alergias son orientativos, no garantizan la ausencia de alérgenos ni sustituyen la comprobación de ingredientes.
 
 Autor: Alejandro Muñoz Paredes.
